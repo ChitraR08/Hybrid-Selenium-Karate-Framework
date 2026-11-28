@@ -1,0 +1,112 @@
+2026-11-24 21:44:43 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-24 21:44:47 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-24 21:49:39 INFO  util.LoggerUtils - Starting test: verifyAddProductToCart
+2026-11-24 21:49:40 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 21:49:52 INFO  util.LoggerUtils - Test PASSED: verifyAddProductToCart
+2026-11-24 21:49:53 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 21:49:53 INFO  util.LoggerUtils - Starting test: verifyHomePage
+2026-11-24 21:49:54 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 21:49:54 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-24 21:49:57 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-24 21:49:57 INFO  util.LoggerUtils - Test PASSED: verifyHomePage
+2026-11-24 21:49:57 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 21:49:57 INFO  util.LoggerUtils - Starting test: verifyProductSearch
+2026-11-24 21:49:58 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 21:50:06 INFO  util.LoggerUtils - Test PASSED: verifyProductSearch
+2026-11-24 21:50:06 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 21:50:06 INFO  util.LoggerUtils - Starting test: verifyProductsNavigation
+2026-11-24 21:50:07 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 21:50:13 INFO  util.LoggerUtils - Test PASSED: verifyProductsNavigation
+2026-11-24 21:50:13 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 21:50:13 INFO  util.LoggerUtils - Starting test: verifyRemoveProductFromCart
+2026-11-24 21:50:14 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 21:50:25 INFO  util.LoggerUtils - Test PASSED: verifyRemoveProductFromCart
+2026-11-24 21:50:25 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:06:30 INFO  util.LoggerUtils - Starting test: verifyAddProductToCart
+2026-11-24 22:06:32 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:06:46 INFO  util.LoggerUtils - Test PASSED: verifyAddProductToCart
+2026-11-24 22:06:46 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:06:47 INFO  util.LoggerUtils - Starting test: verifyHomePage
+2026-11-24 22:06:48 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:06:48 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-24 22:06:50 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-24 22:06:50 INFO  util.LoggerUtils - Test PASSED: verifyHomePage
+2026-11-24 22:06:50 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:06:50 INFO  util.LoggerUtils - Starting test: verifyProductSearch
+2026-11-24 22:06:51 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:06:59 INFO  util.LoggerUtils - Test PASSED: verifyProductSearch
+2026-11-24 22:06:59 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:06:59 INFO  util.LoggerUtils - Starting test: verifyProductsNavigation
+2026-11-24 22:07:00 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:07:06 INFO  util.LoggerUtils - Test PASSED: verifyProductsNavigation
+2026-11-24 22:07:07 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:07:07 INFO  util.LoggerUtils - Starting test: verifyRemoveProductFromCart
+2026-11-24 22:07:08 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:07:19 INFO  util.LoggerUtils - Test PASSED: verifyRemoveProductFromCart
+2026-11-24 22:07:19 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:10:01 INFO  util.LoggerUtils - Starting test: verifyAddProductToCart
+2026-11-24 22:10:03 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:10:17 INFO  util.LoggerUtils - Test PASSED: verifyAddProductToCart
+2026-11-24 22:10:17 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:10:18 INFO  util.LoggerUtils - Starting test: verifyHomePage
+2026-11-24 22:10:19 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:10:19 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-24 22:10:22 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-24 22:10:22 INFO  util.LoggerUtils - Test PASSED: verifyHomePage
+2026-11-24 22:10:22 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:10:22 INFO  util.LoggerUtils - Starting test: verifyProductSearch
+2026-11-24 22:10:24 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:10:35 INFO  util.LoggerUtils - Test PASSED: verifyProductSearch
+2026-11-24 22:10:36 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:10:36 INFO  util.LoggerUtils - Starting test: verifyProductsNavigation
+2026-11-24 22:10:37 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:10:45 INFO  util.LoggerUtils - Test PASSED: verifyProductsNavigation
+2026-11-24 22:10:45 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-24 22:10:45 INFO  util.LoggerUtils - Starting test: verifyRemoveProductFromCart
+2026-11-24 22:10:46 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-24 22:10:59 INFO  util.LoggerUtils - Test PASSED: verifyRemoveProductFromCart
+2026-11-24 22:11:00 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-25 15:05:36 INFO  util.LoggerUtils - Starting test: verifyAddProductToCart
+2026-11-25 15:05:40 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-25 15:06:07 INFO  util.LoggerUtils - Test PASSED: verifyAddProductToCart
+2026-11-25 15:06:08 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-25 15:06:08 INFO  util.LoggerUtils - Starting test: verifyHomePage
+2026-11-25 15:06:09 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-25 15:06:09 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-25 15:06:12 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-25 15:06:12 INFO  util.LoggerUtils - Test PASSED: verifyHomePage
+2026-11-25 15:06:13 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-25 15:06:13 INFO  util.LoggerUtils - Starting test: verifyProductSearch
+2026-11-25 15:06:13 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-25 15:06:35 INFO  util.LoggerUtils - Test PASSED: verifyProductSearch
+2026-11-25 15:06:35 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-25 15:06:35 INFO  util.LoggerUtils - Starting test: verifyProductsNavigation
+2026-11-25 15:06:36 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-25 15:06:44 INFO  util.LoggerUtils - Test PASSED: verifyProductsNavigation
+2026-11-25 15:06:44 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-25 15:06:44 INFO  util.LoggerUtils - Starting test: verifyRemoveProductFromCart
+2026-11-25 15:06:45 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-25 15:07:01 INFO  util.LoggerUtils - Test PASSED: verifyRemoveProductFromCart
+2026-11-25 15:07:02 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-28 04:58:35 INFO  util.LoggerUtils - Starting test: verifyAddProductToCart
+2026-11-28 04:58:37 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-28 04:58:51 INFO  util.LoggerUtils - Test PASSED: verifyAddProductToCart
+2026-11-28 04:58:52 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-28 04:58:53 INFO  util.LoggerUtils - Starting test: verifyHomePage
+2026-11-28 04:58:54 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-28 04:58:54 INFO  util.LoggerUtils - Starting Home Page Test
+2026-11-28 04:58:58 INFO  util.LoggerUtils - Home Page opened successfully
+2026-11-28 04:58:58 INFO  util.LoggerUtils - Test PASSED: verifyHomePage
+2026-11-28 04:58:59 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-28 04:58:59 INFO  util.LoggerUtils - Starting test: verifyProductSearch
+2026-11-28 04:59:00 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-28 04:59:11 INFO  util.LoggerUtils - Test PASSED: verifyProductSearch
+2026-11-28 04:59:11 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-28 04:59:11 INFO  util.LoggerUtils - Starting test: verifyProductsNavigation
+2026-11-28 04:59:12 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-28 04:59:19 INFO  util.LoggerUtils - Test PASSED: verifyProductsNavigation
+2026-11-28 04:59:19 INFO  util.LoggerUtils - Browser closed successfully
+2026-11-28 04:59:19 INFO  util.LoggerUtils - Starting test: verifyRemoveProductFromCart
+2026-11-28 04:59:20 INFO  util.LoggerUtils - Chrome browser launched successfully
+2026-11-28 04:59:42 INFO  util.LoggerUtils - Test PASSED: verifyRemoveProductFromCart
+2026-11-28 04:59:42 INFO  util.LoggerUtils - Browser closed successfully
